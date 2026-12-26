@@ -94,5 +94,3 @@ The database is not encrypted by the application.
 ## Author
 
 Elias Abay
-
-Part of a 100-project software engineering learning roadmap.
